@@ -4,6 +4,8 @@
 
 This project implements proximity voice chat in Among Us. Everyone in an Among Us lobby with this program running will be able to communicate over voice in-game, with no third-party programs required. Spatial audio ensures that you can only hear people close to you.
 
+The purpose of BetterCrewLink is to be a better version of CrewLink with new features such as: listening to people on cameras, support for mobile and also with bug fixes such as: fixing NAT problems.
+
 [license-shield]: https://img.shields.io/github/license/OhMyGuus/BetterCrewLink.svg?style=flat-square
 [license-url]: https://github.com/OhMyGuus/BetterCrewLink/blob/master/LICENSE
 [appveyor-shield]: https://img.shields.io/appveyor/build/OhMyGuus/bettercrewlink
