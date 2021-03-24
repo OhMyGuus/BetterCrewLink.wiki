@@ -1,5 +1,3 @@
-# Common Issues
-
 ## How to resolve this error: 
 ERROR
 
