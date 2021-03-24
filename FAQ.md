@@ -15,6 +15,18 @@
 * Q: Can I play on a BetterCrewLink server using CrewLink or can i play on a CrewLink server using BetterCrewLink?
   * A: Both, the servers works for BetterCrewLink users and with CrewLink users, but it is always recommended that users using the BetterCrewLink server use BetterCrewLink for greater compatibility.
 
+* Q: Does BetterCrewLink update whenever there is an update?
+  * A: Yes, they have an updater that whenever you open the program, it will check for any updates, if there is one it will automatically start updating to the latest version.
+
+* Q: Can I use BetterCrewLink with my Among Us mods?
+  * A: Yes, all mods are compatible with BetterCrewLink (up to 100 players, only one thing is that the more people in the room using BetterCrewLink the more the use of your CPU will increase and you will probably suffer from very strong robotic and locked voices) minus [Among Us: CE](https://gamebanana.com/wips/52892) (Community Edition) for now, because as it uses an old version of Among Us, it cannot recognize it.
+
+* Q: How can I put the BetterCrewLink overlay on my OBS Studio/StreamLabs/other screen recorder programs?
+ * A: ![BetterCrewLink - OBS Overlay](https://i.imgur.com/zjvevBu.png)
+
+* Q: Which "Voice Server" is recommended for me to use?
+  * A: I recommend that you use: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> for better compatibility with BetterCrewLink.
+
 * Q: Do you have a BetterCrewLink Discord so I can ask for help with something?
   * A: Yes and he and the [Official Discord of BetterCrewLink](https://discord.gg/qDqTzvj4SH), if you want to enter click on the image below:
 
