@@ -1,4 +1,4 @@
-## Possible Questions - FAQ
+# Possible Questions - FAQ
 
 ## How it works?
 BetterCrewLink looks at your Among Us memory RAM to get data from your location and with that sends it to the server and the server sends the voice to others who are close to you.
