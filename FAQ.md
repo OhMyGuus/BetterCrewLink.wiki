@@ -16,7 +16,7 @@ Yes, as long as you are on the same server, but if your friend activates a perso
 Both, the servers works for BetterCrewLink users and with CrewLink users, but it is always recommended that users using the BetterCrewLink server use BetterCrewLink for greater compatibility.
 
 ## Does BetterCrewLink work with the new update of Among Us without having the "MENU" bug infinitely in the normal CrewLink?
-Yes.
+Yes, it works with many other things that the normal CrewLink doesn't have, if you want to see the list [click here](https://github.com/OhMyGuus/BetterCrewLink/wiki/Extra-features-fixes-in-this-fork).
 
 ## Does BetterCrewLink update whenever there is an update?
 Yes, they have an updater that whenever you open the program, it will check for any updates, if there is one it will automatically start updating to the latest version.
