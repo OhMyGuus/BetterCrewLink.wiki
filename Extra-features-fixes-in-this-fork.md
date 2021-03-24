@@ -24,3 +24,4 @@
 - Support for custom colors (mods that add more colors)
 - Support for mobile (BETA)
 ```
+**If I missed something you can join in [Discord server](https://discord.gg/qDqTzvj4SH), or in [GitHub](https://github.com/OhMyGuus/BetterCrewLink/issues) or DM me on Discord ([ThaGuus#2140](https://discordapp.com/users/508426414387757057)) it so I can add it**
