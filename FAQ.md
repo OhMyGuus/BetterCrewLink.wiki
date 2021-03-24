@@ -15,6 +15,9 @@
 * Q: Can I play on a BetterCrewLink server using CrewLink or can i play on a CrewLink server using BetterCrewLink?
   * A: Both, the servers works for BetterCrewLink users and with CrewLink users, but it is always recommended that users using the BetterCrewLink server use BetterCrewLink for greater compatibility.
 
+* Q: Does BetterCrewLink work with the new update of Among Us without having the "MENU" bug infinitely in the normal CrewLink?
+  * A: Yes.
+
 * Q: Does BetterCrewLink update whenever there is an update?
   * A: Yes, they have an updater that whenever you open the program, it will check for any updates, if there is one it will automatically start updating to the latest version.
 
