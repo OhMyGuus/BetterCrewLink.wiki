@@ -1,9 +1,9 @@
 [**Home**](#pp)
 
 - [Installation](installation)
+- [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
 - [FAQ](faq)
 - [Common Issues](common-issues)
-- [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
 - [Development](development)
   - [Prerequisites](prerequisites)
   - [Setup](setup)
