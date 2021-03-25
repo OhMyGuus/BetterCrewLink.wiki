@@ -37,4 +37,4 @@ Talk to us on our [Discord](https://discord.gg/qDqTzvj4SH), or [GitHub](https://
 
 ## I want to add a common issue that is happening to several people
 
-If you want me to add a common issue that is happening to some people, talk to me at DM on Discord (Matador#2690) and I’ll see, if it’s really good and it’s happening with a lot of people I’ll add it here.
+If you want me to add a common issue that is happening to some people, talk to me at DM me on Discord (Matador#2690) and I’ll see, if it’s really good and it’s happening with a lot of people I’ll add it here.
