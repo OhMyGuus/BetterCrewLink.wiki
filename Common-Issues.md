@@ -28,6 +28,11 @@ Check if everyone is using the same server, try pressing Ctrl + R or click on th
 ## Robotic voices still going on BetterCrewLink 
 Most of the time BetterCrewLink solves the problem of robotic voices that happen with the normal CrewLink, if not, disable some settings in the BETA/DEBUG category (mainly the VAD option, it consumes a lot of CPU in BetterCrewLink), if that also doesn't work, close some programs on your PC that consume a lot of CPU, but if that doesn't work either, go to a PC parts store and buy a better CPU or use a version web (requires a PC player using the BetterCrewLink app) for more information on this [click here](#installation) and look at the category "PC".
 
+## When I open BetterCrewLink, it doesn't open anything, just the icon and everything is invisible
+Probably when CrewLink opened you denied the firewall's permission and as a result of this bug, just follow this tutorial below to resolve this:
+![BetterCrewLink - Firewall](https://cdn.discordapp.com/attachments/791518772770897980/822583178715463690/unknown.png)
+![BetterCrewLink - Firewall](https://cdn.discordapp.com/attachments/791518772770897980/822583867038760990/unknown.png)
+
 ## My overlay is super buggy and a screen appears above the screen of Among Us
 The overlays in Windows 7 are kind of buggy and they won't work, but to solve this just disable the "Enable overlays" option in the BetterCrewLink settings and that should fix it (yes, if you like the overlay that is very difficult for someone really like that level, the BetterCrewLink developers already know about this bug and are trying to fix it so don't report this bug on Discord or GitHub)
 
