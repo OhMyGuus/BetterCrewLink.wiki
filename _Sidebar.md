@@ -10,4 +10,4 @@
 - [Contributing](contributing)
 - [License](license)
 
-![BetterCrewLink](https://i.imgur.com/2oT65HH.png)
+<a href="https://github.com/OhMyGuus/BetterCrewLink"> ![BetterCrewLink](https://i.imgur.com/2oT65HH.png) </a>
