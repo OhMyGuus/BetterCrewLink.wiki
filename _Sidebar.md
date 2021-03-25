@@ -9,3 +9,5 @@
   - [Setup](setup)
 - [Contributing](contributing)
 - [License](license)
+
+![BetterCrewLink](https://i.imgur.com/2oT65HH.png)
