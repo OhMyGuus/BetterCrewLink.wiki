@@ -44,3 +44,9 @@ If you want me to add a common issue that is happening to some people, talk to m
 
 </p>
 <a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
+
+## Do you have a BetterCrewLink Discord so I can ask for help with something?
+Sure! and he and the [Official Discord of BetterCrewLink](https://discord.gg/qDqTzvj4SH), if you want to enter click on the image below:
+
+</p>
+<a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
