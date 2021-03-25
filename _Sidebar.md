@@ -6,7 +6,7 @@
 - [Common Issues](common-issues)
 - [Development](development)
   - [Prerequisites](development#prerequisites)
-  - [Setup](setup)
+  - [Setup](development#setup)
 - [Contributing](contributing)
 - [License](license)
 
