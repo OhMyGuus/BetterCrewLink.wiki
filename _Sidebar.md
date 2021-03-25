@@ -5,7 +5,7 @@
 - [FAQ](faq)
 - [Common Issues](common-issues)
 - [Development](development)
-  - [Prerequisites](prerequisites)
+  - [Prerequisites](development#prerequisites)
   - [Setup](setup)
 - [Contributing](contributing)
 - [License](license)
