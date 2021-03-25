@@ -35,9 +35,12 @@ The overlays in Windows 7 are kind of buggy and they won't work, but to solve th
 
 Talk to us on our [Discord](https://discord.gg/qDqTzvj4SH), or [GitHub](https://github.com/OhMyGuus/BetterCrewLink/issues) or message me on Discord ([ThaGuus#2140](https://discordapp.com/users/508426414387757057)) and speak your problem over there and we will help you as soon as possible.
 
+</p>
+<a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
+
 ## I want to add a common issue that is happening to several people
 
-If you want me to add a common issue that is happening to some people, talk to me at DM me on Discord (Matador#2690) and I’ll see, if it’s really good and it’s happening with a lot of people I’ll add it here.
+If you want me to add a common issue that is happening to some people, talk to me at DM me on Discord (Matador#2690) or ping me on [BetterCrewLink Discord server](https://discord.gg/qDqTzvj4SH) and I’ll see, if it’s really good and it’s happening with a lot of people I’ll add it here.
 
 </p>
 <a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
