@@ -28,7 +28,9 @@ Check if everyone is using the same server, try pressing Ctrl + R or click on th
 Check if everyone is using the same server, try pressing Ctrl + R or click on the button next to the settings, try to enable NAT Fix (remember that automatically when you activate the NAT Fix option, if you do not live in Europe you will have a 3 second delay, this applies both to the PC application and to the mobile application), make sure that the selected Microphone is the same as the one you use in the BetterCrewLink settings in the "Audio" category, but if none of these things work, verify if "Microphone Sensibility" if it is activated and is at maximum or almost at maximum, if it is, decrease the "Microphone Sensibility" or uncheck the option and it will probably work again.
 
 ## Robotic voices still going on BetterCrewLink 
-Most of the time BetterCrewLink solves the problem of robotic voices that happen with the normal CrewLink, if not, disable some settings in the BETA/DEBUG category (mainly the VAD option, it consumes a lot of CPU in BetterCrewLink), if that also doesn't work, close some programs on your PC that consume a lot of CPU, but if that doesn't work either, go to a PC parts store and buy a better CPU or use a version web (requires a PC player using the BetterCrewLink app) for more information on this [click here](#installation) and look at the category "PC".
+Most of the time BetterCrewLink solves the problem of robotic voices that happen with the normal CrewLink, if not, disable some settings in the BETA/DEBUG category (mainly the VAD option, it consumes a lot of CPU in BetterCrewLink), if that also doesn't work, close some programs on your PC that consume a lot of CPU, but if that doesn't work either, go to a PC parts store and buy a better CPU or use a version web (requires a PC player using the BetterCrewLink app) for more information on this [click here](#installation) and look at the category "PC":
+
+![BetterCrewLink - BETA/DEBUG](https://i.imgur.com/mWnEews.png)
 
 ## When I open BetterCrewLink, it doesn't open anything, just the icon and everything is invisible
 Probably when CrewLink opened you denied the firewall's permission and as a result of this bug, just follow this tutorial [clicking here](https://pureinfotech.com/allow-apps-firewall-windows-10/) and make sure it looks like this:
@@ -36,8 +38,6 @@ Probably when CrewLink opened you denied the firewall's permission and as a resu
 
 ## My overlay is super buggy and a screen appears above the screen of Among Us
 The overlays in Windows 7 are kind of buggy and they won't work, but to solve this just disable the "Enable Overlay" option in the BetterCrewLink settings and that should fix it (yes, if you like the overlay that is very difficult for someone really like that level, the BetterCrewLink developers already know about this bug and are trying to fix it so don't report this bug on Discord or GitHub):
-
-![BetterCrewLink - BETA/DEBUG](https://i.imgur.com/mWnEews.png)
 
 ## My problem is not here, what do I do?
 
