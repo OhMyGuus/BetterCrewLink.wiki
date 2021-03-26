@@ -39,6 +39,8 @@ Probably when CrewLink opened you denied the firewall's permission and as a resu
 ## My overlay is super buggy and a screen appears above the screen of Among Us
 The overlays in Windows 7 are kind of buggy and they won't work, but to solve this just disable the "Enable Overlay" option in the BetterCrewLink settings and that should fix it (yes, if you like the overlay that is very difficult for someone really like that level, the BetterCrewLink developers already know about this bug and are trying to fix it so don't report this bug on Discord or GitHub):
 
+![BetterCrewLink - Overlay](https://i.imgur.com/aW2EPbs.png)
+
 ## My problem is not here, what do I do?
 
 Talk to us on our [Discord](https://discord.gg/qDqTzvj4SH), or [GitHub](https://github.com/OhMyGuus/BetterCrewLink/issues) or message me on Discord ([ThaGuus#2140](https://discordapp.com/users/508426414387757057)) and speak your problem over there and we will help you as soon as possible.
