@@ -6,6 +6,8 @@ BetterCrewLink looks at your Among Us memory RAM to get data from your location 
 ## Is BetterCrewLink a virus?
 No is a false/positive alert of virus, many people use BetterCrewLink as YouTubers and Streamers it is totally safe, Windows ends up kind of "blocking" the file because of a stupid Microsoft license, and this license does the following: if you have it in your program, it will never alert you to viruses, but if it does not have the license, Microsoft will always try to block the program, and for you to put the license in your program to two methods: paying $10,000 to buy the license (we will never do that because we don't make MUCH money from anywhere and everything is thrown in the trash just for one license) and the other and hitting the 10,000 download goal, but then you ask yourself, oh but you have more than 500 thousand downloads (or almost that), so why don't you have the license? Well, whenever we release a new version, all the progress we've made in downloading the previous version goes to waste, so that's why whenever we post a new version of a virus alert, if you still aren't convinced, [click here](https://www.virustotal.com/) and place the BetterCrewLink file, so it will do a scan of the file with "all" antivirus (some antivirus will say it is a trojan or something, but as I said is a false/positive alert of virus)
 
+[![GitHub Downloads][github-shield]][github-url]
+
 ## Does BetterCrewLink work with Steam, Microsoft Store, Epic Game and Cracked versions?
 Yes, but if you use a cracked version, please buy the game and help the developers of Among Us, it costs only $5 and if you use a cracked version know that this is illegal and has a high chance of you being arrested using cracked versions of Among Us.
 
@@ -45,3 +47,6 @@ Yes and he and the [Official Discord of BetterCrewLink](https://discord.gg/qDqTz
 
 </p>
 <a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
+
+[github-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?label=Downloads
+[github-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/
