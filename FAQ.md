@@ -9,7 +9,7 @@ No is a false/positive alert of virus, many people use BetterCrewLink as YouTube
 ## Does BetterCrewLink work with Steam, Microsoft Store, Epic Game and Cracked versions?
 Yes, but if you use a cracked version, please buy the game and help the developers of Among Us, it costs only $5 and if you use a cracked version know that this is illegal and has a high chance of you being arrested using cracked versions of Among Us.
 
-## Q: Can I play with my CrewLink friend using the BetterCrewLink?
+## Can I play with my CrewLink friend using the BetterCrewLink?
 Yes, as long as you are on the same server, but if your friend activates a personalized Lobby Settings option that you don’t have in CrewLink, the function will only work for those with BetterCrewLink and for CrewLink users the option will not work, that is my recommendation and that you speak for your friends or people in the room to download BetterCrewLink.
 
 ## Can I play on a BetterCrewLink server using CrewLink or can i play on a CrewLink server using BetterCrewLink?
