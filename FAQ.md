@@ -24,12 +24,6 @@ Yes, they have an updater that whenever you open the program, it will check for 
 ## Can I use BetterCrewLink with my Among Us mods?
 Yes, all mods are compatible with BetterCrewLink (up to 100 players, only one thing is that the more people in the room using BetterCrewLink the more the use of your CPU will increase and you will probably suffer from very strong robotic and locked voices) minus [Among Us: CE](https://gamebanana.com/wips/52892) (Community Edition) for now, because as it uses an old version of Among Us, it cannot recognize it.
 
-## How can a download BetterCrewLink in Linux/macOS/Chromebook?
-
-No, the Linux version is being developed and you can see its development by [clicking here](https://github.com/OhMyGuus/BetterCrewLink/tree/linux) (and also when I release the version for Linux I will teach here how to use), but the others have not confirmed anything support, but that doesn’t mean you can’t use BetterCrewLink, there’s still a solution which is the web version (requires a PC player using the BetterCrewLink app) for more information on this [click here](#windows) and read the last paragraph of the "Windows" category.
-
-If you’re on a Chromebook, you can use the Android app by [clicking here](#android).
-
 ## How can I put the BetterCrewLink overlay on my OBS Studio/StreamLabs/other screen recorder programs?
 ![BetterCrewLink - OBS Overlay](https://i.imgur.com/zjvevBu.png)
 
