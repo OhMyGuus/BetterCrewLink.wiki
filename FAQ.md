@@ -28,7 +28,13 @@ Yes, they have an updater that whenever you open the program, it will check for 
 Yes, all mods are compatible with BetterCrewLink (up to 100 players, only one thing is that the more people in the room using BetterCrewLink the more the use of your CPU will increase and you will probably suffer from very strong robotic and locked voices) minus [Among Us: CE](https://gamebanana.com/wips/52892) (Community Edition) for now, because as it uses an old version of Among Us, it cannot recognize it.
 
 ## How can I put the BetterCrewLink overlay on my OBS Studio/StreamLabs/other screen recorder programs?
+
+<details>
+<summary> Screenshot explaining how to use OBS Overlay </summary>
+
 ![BetterCrewLink - OBS Overlay](https://i.imgur.com/zjvevBu.png)
+
+</details>
 
 **WARNING: other screen recorder programs that does not have the "Browser" option, OBS Overlay will not work, because you need to put the link for OBS Overlay to work, I recommend that you use <a href="https://obsproject.com/download">OBS Studio</a> or <a href="https://streamlabs.com">Streamlabs</a>, they are the recorders most used by people and also they come with the "Browser" function.**
 
