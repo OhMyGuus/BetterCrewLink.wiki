@@ -34,9 +34,9 @@ Yes, all mods are compatible with BetterCrewLink (up to 100 players, only one th
 
 ![BetterCrewLink - OBS Overlay](https://i.imgur.com/zjvevBu.png)
 
-</details>
-
 **WARNING: other screen recorder programs that does not have the "Browser" option, OBS Overlay will not work, because you need to put the link for OBS Overlay to work, I recommend that you use <a href="https://obsproject.com/download">OBS Studio</a> or <a href="https://streamlabs.com">Streamlabs</a>, they are the recorders most used by people and also they come with the "Browser" function.**
+
+</details>
 
 ## Which "Voice Server" is recommended for me to use?
 I recommend that you use: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> for better compatibility with BetterCrewLink.
