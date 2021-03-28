@@ -19,9 +19,9 @@
 - Microphone echo cancellation.
 - Microphone noise suppression.
 - More overlay positions and you can set the overlay to the top/bottom and you can set it so it shows everyone even when they aren't talking.
-- You can set the lobby up so only death people can talk (normal lobbies but then with death talk)
-- Support for new version of Among Us (v2021.3.5)
-- Support for custom colors (mods that add more colors)
-- Support for mobile (BETA)
+- You can set the lobby up so only death people can talk. (normal lobbies but then with death talk)
+- Support for new version of Among Us. (v2021.3.5)
+- Support for custom colors. (mods that add more colors)
+- Support for mobile. (BETA)
 ```
 **If I missed something you can join in [Discord server](https://discord.gg/qDqTzvj4SH), or in [GitHub](https://github.com/OhMyGuus/BetterCrewLink/issues) or DM me on Discord ([ThaGuus#2140](https://discordapp.com/users/508426414387757057)) it so I can add it**
