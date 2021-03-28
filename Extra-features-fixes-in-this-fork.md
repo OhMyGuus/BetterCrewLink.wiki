@@ -8,7 +8,7 @@
 - More fun settings like hearing through cameras.
 - You can actually disable the overlay.
 - 32bit support, windows 7 support.
-- You can change the volume of alive players after u died.
+- You can change the volume of alive players after you died.
 - You can set BetterCrewLink to topmost.
 - Settings actually sync between players and not half.
 - CPU usage is lower than original CrewLink.
