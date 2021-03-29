@@ -1,4 +1,4 @@
-[**Home**](#pp)
+[**Home**](home)
 
 - [Installation](installation)
 - [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
