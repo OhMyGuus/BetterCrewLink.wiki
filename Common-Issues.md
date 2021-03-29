@@ -58,7 +58,7 @@ Most of the time BetterCrewLink solves the problem of robotic voices that happen
 
 </details>
 
-## When I open BetterCrewLink, it doesn't open anything, just the icon and everything is invisible/black
+## When I open BetterCrewLink, it doesn't open anything, just the icon and everything is invisible or black
 Probably when CrewLink opened you denied the firewall's permission and as a result of this bug, just follow this tutorial [clicking here](https://pureinfotech.com/allow-apps-firewall-windows-10/) and make sure it looks like this:
 ![BetterCrewLink - Firewall](https://cdn.discordapp.com/attachments/791518772770897980/824765495730765874/unknown.png)
 
