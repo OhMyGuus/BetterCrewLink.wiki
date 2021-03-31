@@ -21,7 +21,7 @@ B) You get the administrator message after you launched the game -> You started 
 Watch this video for a better understanding, (but instead of doing it on CrewLink, you’ll do it on BetterCrewLink): https://youtu.be/CoUtc5WyALE
 
 ## I can't I hear anyone or some people
-Check if everyone is using the same server, try pressing Ctrl + R or click on the button next to the settings, make sure that the selected Audio Input is the same as the one you use in the BetterCrewLink settings in the "Audio" category, but if none of these things work, try to activate NAT Fix in the settings that is in the "Advanced" category or open your NAT in your config router (remember that automatically when you activate the NAT Fix option, if you do not live in Europe you will have a 3 second delay, this applies both to the PC application and to the mobile application) like this:
+Check if everyone is using the <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> Voice Server, try pressing Ctrl + R or click on the button next to the settings, make sure that the selected Audio Input is the same as the one you use in the BetterCrewLink settings in the "Audio" category, but if none of these things work, try to activate NAT Fix in the settings that is in the "Advanced" category or open your NAT in your config router (remember that automatically when you activate the NAT Fix option, if you do not live in Europe you will have a 3 second delay, this applies both to the PC application and to the mobile application) like this:
 
 <details>
 <summary> Screenshot of example </summary>
@@ -31,7 +31,7 @@ Check if everyone is using the same server, try pressing Ctrl + R or click on th
 </details>
 
 ## I can't everyone hear me or can't hear one person or more
-Check if everyone is using the same server, try pressing Ctrl + R or click on the button next to the settings, try to enable NAT Fix (remember that automatically when you activate the NAT Fix option, if you do not live in Europe you will have a 3 second delay, this applies both to the PC application and to the mobile application), make sure that the selected Microphone is the same as the one you use in the BetterCrewLink settings in the "Audio" category, but if none of these things work, verify if "Microphone Sensibility" if it is activated and is at minimum or almost at minimum, if so, increase the "Microphone sensitivity" or uncheck it and it will probably work again:
+Check if everyone is using the <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> Voice Server, try pressing Ctrl + R or click on the button next to the settings, try to enable NAT Fix (remember that automatically when you activate the NAT Fix option, if you do not live in Europe you will have a 3 second delay, this applies both to the PC application and to the mobile application), make sure that the selected Microphone is the same as the one you use in the BetterCrewLink settings in the "Audio" category, but if none of these things work, verify if "Microphone Sensibility" if it is activated and is at minimum or almost at minimum, if so, increase the "Microphone sensitivity" or uncheck it and it will probably work again:
 
 <details>
 <summary> Screenshot of example - NAT Fix </summary>
@@ -62,6 +62,10 @@ Most of the time BetterCrewLink solves the problem of robotic voices that happen
 ## When I open BetterCrewLink, it doesn't open anything, just the icon and everything is invisible or black
 Probably when CrewLink opened you denied the firewall's permission and as a result of this bug, just follow this tutorial [clicking here](https://pureinfotech.com/allow-apps-firewall-windows-10/) and make sure it looks like this:
 ![BetterCrewLink - Firewall](https://cdn.discordapp.com/attachments/791518772770897980/824765495730765874/unknown.png)
+
+## There is a delay in the BetterCrewLink voices
+
+Usually this is a very common problem with people who have a not so good internet or a not so good PC, so check if your internet connection is good by clicking here and checking if your PC has mainly a good CPU, in case the problem still continue check if everyone is using "Voice Server" of: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> and if someone in the room has NAT Fix enabled, if enabled, ask him to disable it because NAT Fix adds a little delay to the voice, but also a warning, who there are NAT problems you cannot disable this because otherwise you will have problems not listening to certain people or speaking so you will have to continue with this delay
 
 ## My overlay is super buggy and a screen appears above the screen of Among Us
 The overlays in Windows 7 are kind of buggy and they won't work, but to solve this just disable the "Enable Overlay" option in the BetterCrewLink settings and that should fix it (yes, if you like the overlay that is very difficult for someone really like that level, the BetterCrewLink developers already know about this bug and are trying to fix it so don't report this bug on Discord or GitHub):
