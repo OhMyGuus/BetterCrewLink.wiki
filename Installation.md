@@ -9,18 +9,19 @@ Use a web version: <a href="https://web.bettercrewl.ink">`https://web.bettercrew
 In my opinion I recommend you use the web version if your PC is a very bad PC, because from what I had in my experience with BetterCrewLink people who download BetterCrewLink and use it with a very weak PC (practically on a very weak laptop) no had a good experience, he suffered from robotic voices constantly, so in my opinion if you have a very weak PC, ask your friend who has a medium or good PC to download and use BetterCrewLink, activate the "Mobile Host" option that is in the settings and then just enter the site, accept microphone permission, put the same name in Among Us and the code too and click on "Connect", enter the room and you're done.
 
 ## Linux
-Thanks to the following contributors we got Linux working as well:
 
-- [TheGreatMcPain](https://github.com/TheGreatMcPain) -> Crewlink fork, Keyboard watcher fork, memoryjs fork
-- [zbanks](https://github.com/zbanks) -> Memoryjs fork
-- [Donokami](https://github.com/Donokami) -> Testing and helping  
-
-To run it on Linux run the following commands: 
+To install & run it on Linux run the following commands: 
 ```wget "https://mirror.bettercrewl.ink/pc/latest/BetterCrewlink-Linux.AppImage"
 chmod +x BetterCrewlink-Linux.AppImage
 echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
 ./BetterCrewlink-Linux.AppImage
 ```
+The Linux version is thanks to the following contributors: 
+
+- [TheGreatMcPain](https://github.com/TheGreatMcPain) -> Crewlink fork, Keyboard watcher fork, memoryjs fork
+- [zbanks](https://github.com/zbanks) -> Memoryjs fork
+- [Donokami](https://github.com/Donokami) -> Testing and helping  
+
 
 ## macOS:
 
