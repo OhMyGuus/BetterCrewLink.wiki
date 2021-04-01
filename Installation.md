@@ -22,6 +22,19 @@ You will need a person using BetterCrewLink on the PC and with the "Mobile Host"
 
 For now there is no support for iOS, but you can bring support for iOS, but the project needs $100 to pay Apple's license to put the app on the App Store, so if you have money and feel like helping [donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=KS43BDTGN76JQ) or [donate via Buy Me a Coffee](https://www.buymeacoffee.com/OhMyGuus).
 
+## LINUX: 
+
+We have a Linux version now thanks to:
+[TheGreatMcPain](https://github.com/TheGreatMcPain)
+[zbanks](https://github.com/zbanks)
+
+```
+wget "https://mirror.bettercrewl.ink/pc/latest/BetterCrewlink-Linux.AppImage"
+chmod +x BetterCrewlink-Linux.AppImage
+echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
+./BetterCrewlink-Linux.AppImage
+```
+
 or
 
 Use a Web version (until they get $100 to put the app on the App Store): <a href="https://web.bettercrewl.ink">`https://web.bettercrewl.ink`</a> and when you open the website, allow the permission of the microphone it will ask for, put the same name and code that is in Among Us, click on "Connect", enter the room and that's it (the web version only works with official CrewLink server: <a href="https://crewl.ink">`https://crewl.ink`</a>, it cannot be any other than the official server one <a href="https://crewl.ink">`https://crewl.ink`</a>, the official BetterCrewLink server: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> and the others that use the project [OhMyGuus/BetterCrewLink-server](https://github.com/OhMyGuus/BetterCrewLink-server)).
