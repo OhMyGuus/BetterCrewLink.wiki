@@ -8,7 +8,7 @@
   - [Prerequisites](development#prerequisites)
   - [Setup](development#setup)
 - [Contributing](contributing)
-- [Contributors](contributors)
+  - [Contributors](contributing#contributors)
 - [License](license)
 
 <a href="https://github.com/OhMyGuus/BetterCrewLink"> ![BetterCrewLink](https://i.imgur.com/2oT65HH.png) </a>
