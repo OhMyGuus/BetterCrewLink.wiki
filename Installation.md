@@ -29,7 +29,7 @@ Thanks to the following contributors we got Linux working as well:
 [Donokami](https://github.com/Donokami) 
 
 
-## Linux/macOS/Chromebook:
+## macOS/Chromebook:
 
 No, the Linux version is being developed and you can see its development by [clicking here](https://github.com/OhMyGuus/BetterCrewLink/tree/linux) (and also when I release the version for Linux I will teach here how to use), but the others have not confirmed anything support, but that doesn’t mean you can’t use BetterCrewLink, there’s still a solution which is the web version (requires a PC player using the BetterCrewLink app) for more information on this [click here](#windows) and read the last paragraph of the "Windows" category.
 
