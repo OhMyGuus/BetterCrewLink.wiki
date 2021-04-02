@@ -6,7 +6,7 @@ This project implements proximity voice chat in Among Us. Everyone in an Among U
 
 ## What is the difference if I use BetterCrewLink instead of using CrewLink?
 
-BetterCrewLink is a fork and better version of CrewLink with new features such as: listening to people on cameras, support for mobile, support for new version v2021.4.1 and also with bug fixes such as: fixing NAT problems, robotic voices and it works just like CrewLink did.
+BetterCrewLink is a fork and better version of CrewLink with new features such as: listening to people on cameras, support for mobile, support for new version (v2021.3.31.3 and v2021.4.1) and also with bug fixes such as: fixing NAT problems, robotic voices and it works just like CrewLink did.
 
 [github-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?label=Downloads
 [github-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/
