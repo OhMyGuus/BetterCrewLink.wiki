@@ -39,5 +39,5 @@ For now there is no support for iOS, but you can bring support for iOS, but the 
 However you can use the [web version](#web) temporarily.
 
 ## Web
-For IOS or people with lower end pc's there is also a web version: <a href="https://web.bettercrewl.ink">`https://web.bettercrewl.ink`</a> 
-To get it to work put the same name and code that is in Among Us, click on "Connect", enter the room and that's it (the web version only works with the official BetterCrewLink server: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> and the others that use the project [OhMyGuus/BetterCrewLink-server](https://github.com/OhMyGuus/BetterCrewLink-server)) and have `https` setup.
+For iOS or people with lower end PC's there is also a web version: <a href="https://web.bettercrewl.ink">`https://web.bettercrewl.ink`</a> 
+To get it to work put the same name and code that is in Among Us, click on "Connect", enter the room and that's it (the web version only works with the official BetterCrewLink server: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> and the others that use the project [OhMyGuus/BetterCrewLink-server](https://github.com/OhMyGuus/BetterCrewLink-server)) and have `https://` setup.
