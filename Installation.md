@@ -35,7 +35,7 @@ You will need a person using BetterCrewLink on the PC and with the "Mobile Host"
 
 ## iOS
 
-For now there is no support for iOS, but you can bring support for iOS, but the project needs $100 to pay Apple's license to put the app on the App Store, so if you have money and feel like helping [donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=KS43BDTGN76JQ) or [donate via Buy Me a Coffee](https://www.buymeacoffee.com/OhMyGuus). (The goal has been reached we are working now to get it all working and to get it to the appstore. Thanks for all the support!)
+For now there is no support for iOS, but you can bring support for iOS, but the project needs $100 to pay Apple's license to put the app on the App Store, so if you have money and feel like helping [donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=KS43BDTGN76JQ) or [donate via Ko-fi](https://ko-fi.com/ohmyguus). (The goal has been reached we are working now to get it all working and to get it to the appstore. Thanks for all the support!)
 
 However you can use the [web version](#web) temporarily.
 
