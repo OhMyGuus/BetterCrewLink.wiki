@@ -4,7 +4,7 @@
   - [Windows](installation#windows)
   - [Linux](installation#linux)
   - [macOS](installation#macos)
-  - [Android & Chromebook](installation#androidchromebook)
+  - [Android & Chromebook](installation#android--chromebook)
   - [iOS](installation#ios)
   - [Web](installation#web)
 - [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
