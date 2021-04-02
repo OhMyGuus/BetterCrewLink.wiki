@@ -1,4 +1,4 @@
-## Windows:
+## Windows
 
 [Click here](https://github.com/OhMyGuus/BetterCrewLink/releases/latest) and go to the Downloads section and click on "Download from GitHub" or "Download from Mirror" (you can download either one, they will download the same program), open the program, join or create a room on Among Us and that's it.
 
@@ -22,22 +22,22 @@ The Linux version is thanks to the following contributors:
 - [zbanks](https://github.com/zbanks) -> Memoryjs fork
 - [Donokami](https://github.com/Donokami) -> Testing and helping  
 
-## macOS:
+## macOS
 
 No, the Linux version is being developed and you can see its development by [clicking here](https://github.com/OhMyGuus/BetterCrewLink/tree/linux) (and also when I release the version for Linux I will teach here how to use), but the others have not confirmed anything support, but that doesn’t mean you can’t use BetterCrewLink, there’s still a solution which is the web version (requires a PC player using the BetterCrewLink app) for more information on this [click here](#windows) and read the last paragraph of the "Windows" category.
 
 If you’re on a Chromebook, you can use the Android app by [clicking here](#android).
 
-## Android & Chromebook:
+## Android & Chromebook
 
 You will need a person using BetterCrewLink on the PC and with the "Mobile Host" option enabled (to activate and just go in the settings and go down until you find the Mobile Host option) and the person on the cell phone will need to have the application from the [Play Store](https://play.google.com/store/apps/details?id=io.bettercrewlink.app) and when you open the application, allow the permissions it will ask for, put the same name and code that is in Among Us, click on "Connect", enter the room and that's it (remember that the mobile app only supports `https://` servers that don't have `https://` won't work for the mobile version).
 
-## iOS:
+## iOS
 
 For now there is no support for iOS, but you can bring support for iOS, but the project needs $100 to pay Apple's license to put the app on the App Store, so if you have money and feel like helping [donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=KS43BDTGN76JQ) or [donate via Buy Me a Coffee](https://www.buymeacoffee.com/OhMyGuus). (The goal has been reached we are working now to get it all working and to get it to the appstore. Thanks for all the support!)
 
 However you can use the [web version](#Web) temporarily.
 
-## Web:
+## Web
 For IOS or people with lower end pc's there is also a web version: <a href="https://web.bettercrewl.ink">`https://web.bettercrewl.ink`</a> 
 To get it to work put the same name and code that is in Among Us, click on "Connect", enter the room and that's it (the web version only works with the official BetterCrewLink server: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> and the others that use the project [OhMyGuus/BetterCrewLink-server](https://github.com/OhMyGuus/BetterCrewLink-server)) and have `https` setup.
