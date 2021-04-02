@@ -1,6 +1,12 @@
 [**Home**](home)
 
 - [Installation](installation)
+  - [Windows](installation#windows)
+  - [Linux](installation#linux)
+  - [macOS](installation#macos)
+  - [Android & Chromebook](installation#androidchromebook)
+  - [iOS](installation#ios)
+  - [Web](installation#web)
 - [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
 - [FAQ](faq)
 - [Common Issues](common-issues)
