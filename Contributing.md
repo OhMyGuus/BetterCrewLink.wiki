@@ -8,6 +8,8 @@ Any contributions you make are greatly appreciated.
 
 ## Contributors
 
+[![Contributors][contributors-shield]][contributors-url]
+
 Since GitHub does not allow you to have a list of project contributors with a fork, so I decided to make my own for the people who help the project, to be remembered with their credits.
 
 * [OhMyGuus](https://github.com/OhMyGuus) for make various things for [BetterCrewLink](https://github.com/OhMyGuus/BetterCrewLink), example: NAT Fix, more overlays, support for Mobile and owner of project
@@ -26,3 +28,6 @@ Since GitHub does not allow you to have a list of project contributors with a fo
 * [MatadorProBr](https://github.com/MatadorProBr) for make this list of Contribuators, better README.md, wiki
 
 A big thank you to all those people who contributed and still contribute to this project to stay alive, thank you for being part of this BetterCrewLink community!
+
+[contributors-shield]: https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors
+[contributors-url]: https://github.com/OhMyGuus/BetterCrewLink/graphs/contributors
