@@ -37,8 +37,16 @@ You will need a person using BetterCrewLink on the PC and with the "Mobile Host"
 
 For now there is no support for iOS, but you can bring support for iOS, but the project needs $100 to pay Apple's license to put the app on the App Store, so if you have money and feel like helping [donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=KS43BDTGN76JQ) or [donate via Ko-fi](https://ko-fi.com/ohmyguus). (The goal has been reached we are working now to get it all working and to get it to the appstore. Thanks for all the support!)
 
+[![Support BetterCrewLink][paypal-shield]][paypal-url] [![Support BetterCrewLink][kofi-shield]][kofi-url]
+
 However you can use the [web version](#web) temporarily.
 
 ## Web
+
 For iOS or people with lower end PC's there is also a web version: <a href="https://web.bettercrewl.ink">`https://web.bettercrewl.ink`</a> 
 To get it to work put the same name and code that is in Among Us, click on "Connect", enter the room and that's it (the web version only works with the official BetterCrewLink server: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> and the others that use the project [OhMyGuus/BetterCrewLink-server](https://github.com/OhMyGuus/BetterCrewLink-server)) and have `https://` setup.
+
+[paypal-shield]: https://img.shields.io/badge/Support-BetterCrewLink-purple?logo=PayPal
+[paypal-url]: https://www.paypal.com/donate?hosted_button_id=KS43BDTGN76JQ
+[kofi-shield]: https://img.shields.io/badge/Support-BetterCrewLink-purple?logo=Ko-fi&logoColor=white
+[kofi-url]: https://ko-fi.com/ohmyguus
