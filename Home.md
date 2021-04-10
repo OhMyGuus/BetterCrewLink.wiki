@@ -14,7 +14,7 @@ BetterCrewLink is a fork and better version of CrewLink (proximity voice chat in
 [release-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/latest
 [license-shield]: https://img.shields.io/github/license/OhMyGuus/BetterCrewLink?label=License
 [license-url]: https://github.com/OhMyGuus/BetterCrewLink/blob/nightly/LICENSE
-[appveyor-shield]: https://img.shields.io/appveyor/build/OhMyGuus/bettercrewlink?logo=AppVeyor&label=Build
+[appveyor-shield]: https://img.shields.io/appveyor/build/OhMyGuus/bettercrewlink?logo=AppVeyor&label=Build%20(CI)
 [appveyor-url]: https://ci.appveyor.com/project/OhMyGuus/bettercrewlink
 [paypal-shield]: https://img.shields.io/badge/Support-BetterCrewLink-purple?logo=PayPal
 [paypal-url]: https://www.paypal.com/donate?hosted_button_id=KS43BDTGN76JQ
