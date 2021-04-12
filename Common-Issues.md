@@ -24,6 +24,22 @@ B) You get the administrator message after you launched the game -> You started 
 
 Watch this video for a better understanding, (but instead of doing it on CrewLink, you’ll do it on BetterCrewLink): https://youtu.be/CoUtc5WyALE
 
+## How do resolve this error:
+```
+ERROR
+Couldn't connect to your microphone:
+NotReadableError: Could not start audio source
+Need help? Get support
+```
+
+<details>
+<summary> Screenshot of example </summary>
+
+![BetterCrewLink - NotReadableError](https://i.imgur.com/1PfjnxY.png)
+
+</details>
+Right click on BetterCrewLink, then click on Properties, Compatibility, check the option "Run this program in compatibility mode" and then select Windows 8, press "Apply" below and then "Ok" or see a tutorial more explained how to do this on how to solve this by [clicking here](https://www.c-sharpcorner.com/UploadFile/7e39ca/run-programs-in-windows-8-compatibility-mode/), if this tutorial does not work, try to disable your antivirus (mainly Kaspersky as it blocks the microphone permission for some applications, so BetterCrewLink cannot detect your microphone)
+
 ## I can't I hear anyone or some people
 Check if everyone is using the <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> Voice Server, try pressing Ctrl + R or click on the button next to the settings, make sure that the selected Audio Input is the same as the one you use in the BetterCrewLink settings in the "Audio" category, but if none of these things work, try to activate NAT Fix in the settings that is in the "Advanced" category or open your NAT in your config router (remember that automatically when you activate the NAT Fix option, if you do not live in Europe you will have a 3 second delay, this applies both to the PC application and to the mobile application) like this:
 
