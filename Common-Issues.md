@@ -24,7 +24,7 @@ B) You get the administrator message after you launched the game -> You started 
 
 Watch this video for a better understanding, (but instead of doing it on CrewLink, you’ll do it on BetterCrewLink): https://youtu.be/CoUtc5WyALE
 
-## How do resolve this error:
+## How to resolve this error:
 ```
 ERROR
 Couldn't connect to your microphone:
