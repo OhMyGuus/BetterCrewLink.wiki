@@ -44,6 +44,8 @@ Yes, all mods are compatible with BetterCrewLink (up to 100 players, only one th
 ## Which "Voice Server" is recommended for me to use?
 I recommend that you use: <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> for better compatibility with BetterCrewLink.
 
+[![BetterCrewLink Voice Server Status][status-shield]][status-url] [![BetterCrewLink Voice Server Uptime][uptime-shield]][uptime-url]
+
 ## My question is not here, what do I do?
 
 Talk to us on our [Discord](https://discord.gg/qDqTzvj4SH), or [GitHub](https://github.com/OhMyGuus/BetterCrewLink/issues) or message me on Discord ([ThaGuus#2140](https://discordapp.com/users/508426414387757057)) and speak your question over there and we will help you as soon as possible.
@@ -60,3 +62,7 @@ Yes and he and the [Official Discord of BetterCrewLink](https://discord.gg/qDqTz
 
 [downloads-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?logo=GitHub&label=Downloads
 [downloads-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/
+[status-shield]: https://img.shields.io/nodeping/status/d05ourk4-xif3-4x57-83ro-59qr0yr5j33l?down_message=Offline&label=Status&up_message=Online
+[status-url]: https://bettercrewl.ink/
+[uptime-shield]: https://img.shields.io/nodeping/uptime/d05ourk4-xif3-4x57-83ro-59qr0yr5j33l?label=Uptime
+[uptime-url]: https://bettercrewl.ink/
