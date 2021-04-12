@@ -1,3 +1,7 @@
+## I'm using/not using a mod, some bugs start to happen, like, when I enter a room it's in MENU, the room code appears but no one appears, in the overlay everyone turns red with very strange characters in your names
+
+Usually this happens a lot with people who use mod because the mods edit some of the RAM memory and BetterCrewLink can't detect it properly, but to a solution for that, just open Among Us and wait to load, after loading open the BetterCrewLink and wait for it to load, after loading sign in or create a lobby on Online and see if it's working.
+
 ## How to resolve this error:
 ```
 ERROR
