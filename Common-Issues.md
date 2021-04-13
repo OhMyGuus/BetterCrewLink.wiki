@@ -101,18 +101,27 @@ The overlays in Windows 7 are kind of buggy and they won't work, but to solve th
 
 Talk to us on our [Discord](https://discord.gg/qDqTzvj4SH), or [GitHub](https://github.com/OhMyGuus/BetterCrewLink/issues) or message me on Discord ([ThaGuus#2140](https://discordapp.com/users/508426414387757057)) and speak your problem over there and we will help you as soon as possible.
 
-</p>
-<a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
+<div>
+  <a target="_blank" href="https://discord.gg/qDqTzvj4SH" title="Join our Discord!">
+    <img height="75px" draggable="false" src="https://discordapp.com/api/guilds/791516611143270410/widget.png?style=banner2" alt="Join our Discord!">
+  </a>
+</div>
 
 ## I want to add a common issue that is happening to several people
 
 If you want me to add a common issue that is happening to some people, talk to me at DM me on Discord (Matador#2690) or ping me on [BetterCrewLink Discord server](https://discord.gg/qDqTzvj4SH) and I’ll see, if it’s really good and it’s happening with a lot of people I’ll add it here.
 
-</p>
-<a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
+<div>
+  <a target="_blank" href="https://discord.gg/qDqTzvj4SH" title="Join our Discord!">
+    <img height="75px" draggable="false" src="https://discordapp.com/api/guilds/791516611143270410/widget.png?style=banner2" alt="Join our Discord!">
+  </a>
+</div>
 
 ## Do you have a BetterCrewLink Discord so I can ask for help with something?
 Sure! and he and the [Official Discord of BetterCrewLink](https://discord.gg/qDqTzvj4SH), if you want to enter click on the image below:
 
-</p>
-<a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
+<div>
+  <a target="_blank" href="https://discord.gg/qDqTzvj4SH" title="Join our Discord!">
+    <img height="75px" draggable="false" src="https://discordapp.com/api/guilds/791516611143270410/widget.png?style=banner2" alt="Join our Discord!">
+  </a>
+</div>
