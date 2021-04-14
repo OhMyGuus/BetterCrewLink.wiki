@@ -57,8 +57,11 @@ If you want me to add a common question that is happening to some people, talk t
 ## Do you have a BetterCrewLink Discord so I can ask for help with something?
 Yes and he and the [Official Discord of BetterCrewLink](https://discord.gg/qDqTzvj4SH), if you want to enter click on the image below:
 
-</p>
-<a href="https://discord.gg/qDqTzvj4SH"> <img src="https://i.imgur.com/XpnBhTW.png" width="150px" /> </a>
+<div>
+  <a target="_blank" href="https://discord.gg/qDqTzvj4SH" title="Join our Discord!">
+    <img height="75px" draggable="false" src="https://discordapp.com/api/guilds/791516611143270410/widget.png?style=banner2" alt="Join our Discord!">
+  </a>
+</div>
 
 [downloads-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?logo=GitHub&label=Downloads
 [downloads-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/
