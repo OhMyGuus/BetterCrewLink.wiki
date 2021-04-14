@@ -33,7 +33,7 @@ Need help? Get support
 ```
 
 <details>
-<summary> Screenshot of example </summary>
+<summary> Example error screenshot </summary>
 
 ![BetterCrewLink - NotReadableError](https://i.imgur.com/1PfjnxY.png)
 
@@ -53,7 +53,7 @@ Right click on BetterCrewLink, then click on Properties, Compatibility, check th
 Check if everyone is using the <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> Voice Server, try pressing Ctrl + R or click on the button next to the settings, make sure that the selected Audio Input is the same as the one you use in the BetterCrewLink settings in the "Audio" category, but if none of these things work, try to activate NAT Fix in the settings that is in the "Advanced" category or open your NAT in your config router (remember that automatically when you activate the NAT Fix option, if you do not live in Europe you will have a 3 second delay, this applies both to the PC application and to the mobile application) like this:
 
 <details>
-<summary> Screenshot of example </summary>
+<summary> Example screenshot </summary>
 
 ![BetterCrewLink](https://i.imgur.com/7s1fBHz.png)
 
@@ -63,14 +63,14 @@ Check if everyone is using the <a href="https://bettercrewl.ink">`https://better
 Check if everyone is using the <a href="https://bettercrewl.ink">`https://bettercrewl.ink`</a> Voice Server, try pressing Ctrl + R or click on the button next to the settings, try to enable NAT Fix (remember that automatically when you activate the NAT Fix option, if you do not live in Europe you will have a 3 second delay, this applies both to the PC application and to the mobile application), make sure that the selected Microphone is the same as the one you use in the BetterCrewLink settings in the "Audio" category, but if none of these things work, verify if "Microphone Sensibility" if it is activated and is at minimum or almost at minimum, if so, increase the "Microphone sensitivity" or uncheck it and it will probably work again:
 
 <details>
-<summary> Screenshot of example - NAT Fix </summary>
+<summary> Example screenshot - NAT Fix </summary>
 
 ![BetterCrewLink](https://i.imgur.com/7s1fBHz.png)
 
 </details>
 
 <details>
-<summary> Screenshot of example - Microphone Sensivility </summary>
+<summary> Example screenshot - Microphone Sensivility </summary>
 
 ![BetterCrewLink - Microphone Sensitivity](https://i.imgur.com/n3keeUx.png)
 
@@ -82,7 +82,7 @@ Most of the time BetterCrewLink solves the problem of robotic voices that happen
 </details>
 
 <details>
-<summary> Screenshot of example</summary>
+<summary> Example screenshot </summary>
 
 ![BetterCrewLink - BETA/DEBUG](https://i.imgur.com/mWnEews.png)
 
@@ -100,7 +100,7 @@ Usually this is a very common problem with people who have a not so good interne
 The overlays in Windows 7 are kind of buggy and they won't work, but to solve this just disable the "Enable Overlay" option in the BetterCrewLink settings and that should fix it (yes, if you like the overlay that is very difficult for someone really like that level, the BetterCrewLink developers already know about this bug and are trying to fix it so don't report this bug on Discord or GitHub):
 
 <details>
-<summary> Screenshot of example</summary>
+<summary> Example screenshot </summary>
 
 ![BetterCrewLink - Overlay](https://i.imgur.com/aW2EPbs.png)
 
