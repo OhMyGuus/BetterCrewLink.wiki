@@ -41,5 +41,5 @@ Any contributions you make are greatly appreciated.
 
 A big thank you to all those people who contributed and still contribute to this project to stay alive, thank you so much for being part of this BetterCrewLink community!
 
-[contributors-shield]: https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?logo=GitHub&label=Contributors
+[contributors-shield]: https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors&logo=GitHub
 [contributors-url]: https://github.com/OhMyGuus/BetterCrewLink/graphs/contributors
