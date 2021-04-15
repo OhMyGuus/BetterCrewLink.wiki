@@ -13,6 +13,7 @@
   - [Prerequisites](development#prerequisites)
   - [Setup](development#setup)
 - [Contributing](contributing)
+- [Translating](contributing#translating)
   - [Contributors](contributing#contributors)
 - [License](license)
 
