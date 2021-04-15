@@ -35,6 +35,8 @@ There are two methods for this:
 2. Search for the name of your language you want to translate.
 3. Click on it and start translating.
 
+[![Crowdin][crowdin-shield]][crowdin-url]
+
 </details>
 
 ### Contributors
@@ -74,3 +76,5 @@ A big thank you to all those people who contributed and still contribute to this
 
 [contributors-shield]: https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors&logo=GitHub
 [contributors-url]: https://github.com/OhMyGuus/BetterCrewLink/graphs/contributors
+[crowdin-shield]: https://badges.crowdin.net/bettercrewlink/localized.svg
+[crowdin-url]: https://crowdin.com/project/bettercrewlink
