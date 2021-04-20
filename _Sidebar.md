@@ -18,4 +18,4 @@
   - [Contributors](Contributing#Contributors)
 - [License](License)
 
-<a href="https://github.com/OhMyGuus/BetterCrewLink"> ![BetterCrewLink](https://i.imgur.com/2oT65HH.png) </a>
+<a href="https://github.com/OhMyGuus/BetterCrewLink"> ![BetterCrewLink](https://github.com/OhMyGuus/BetterCrewLink/blob/nightly/logo.png?raw=true) </a>
