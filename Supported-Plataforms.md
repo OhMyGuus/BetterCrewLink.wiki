@@ -1,4 +1,4 @@
-| Version | Supported          |
+| Plataform | Supported |
 | ------- | ------------------ |
 | [Steam](https://github.com/OhMyGuus/BetterCrewLink) | ✅ |
 | [itch.io](https://github.com/OhMyGuus/BetterCrewLink) | ✅ |
