@@ -1,4 +1,22 @@
-<h1 align="center">BetterCrewLink</h1>
+<br />
+<p align="center">
+  <a href="https://github.com/OhMyGuus/BetterCrewLink">
+    <img src="https://github.com/OhMyGuus/BetterCrewLink/raw/better-readme/logo.png" alt="Logo">
+  </a>
+  <br/>
+  <sub>Logo made by <a href="https://github.com/SirBuvex">SirBuvex</a></sub>
+</p>
+<h3 align="center"><a href="https://github.com/OhMyGuus/BetterCrewLink">BetterCrewLink</a> a <a href="https://github.com/ottomated/CrewLink">CrewLink</a> fork with extra features & better support</h3>
+
+  <p align="center">
+    Free, open, Among Us proximity voice chat.
+    <br />
+    <a href="https://github.com/OhMyGuus/BetterCrewLink/issues">Report Bug</a>
+    ·
+    <a href="https://github.com/OhMyGuus/BetterCrewLink/issues">Request Feature</a>
+    ·
+    <a href="#Windows">Installation Instructions</a>
+<hr />
 
 <p>
 <p align="center">
@@ -17,6 +35,8 @@
     <a href="https://crowdin.com/project/bettercrewlink"><img src="https://badges.crowdin.net/bettercrewlink/localized.svg" alt="Translations"></img></a>
 </p>
 <hr />
+
+## About the Project
 
 This project implements proximity voice chat in Among Us. Everyone in an Among Us lobby with this program running will be able to communicate over voice in-game, with no third-party programs required. Spatial audio ensures that you can only hear people close to you.
 
