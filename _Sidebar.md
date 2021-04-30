@@ -1,7 +1,8 @@
-[**About The Project**](home)
+**Info about Project**
 
-
+- [About The Project](home)
 - [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
+- [Supported Plataforms](Supported-Plataforms)
 
 **Installation**
 
@@ -11,19 +12,22 @@
 - [iOS & macOS](Installation#iOS--macOS)
 - [Web](Installation#Web)
 
-- [Supported Plataforms](Supported-Plataforms)
-
-**FAQ/Common Issues**
+**Information**
 
 - [FAQ](FAQ)
 - [Common Issues](Common-Issues)
+
+**For Developers**
 
 - [Development](Development)
   - [Prerequisites](Development#Prerequisites)
   - [Setup](Development#Setup)
 - [Contributing](Contributing)
 - [Translating](Contributing#Translating)
-- [License](License)
+
+**GPL-3.0 License**
+
+- [**License**](License)
 
 <br />
 <a href="https://github.com/OhMyGuus/BetterCrewLink">
