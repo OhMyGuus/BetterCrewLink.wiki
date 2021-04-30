@@ -15,7 +15,7 @@
     ·
     <a href="https://github.com/OhMyGuus/BetterCrewLink/issues">Request Feature</a>
     ·
-    <a href="#Windows">Installation Instructions</a>
+    <a href="#Installation">Installation Instructions</a>
 <hr />
 
 <p>
