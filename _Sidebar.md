@@ -15,7 +15,10 @@
   - [Setup](Development#Setup)
 - [Contributing](Contributing)
 - [Translating](Contributing#Translating)
-  - [Contributors](Contributing#Contributors)
 - [License](License)
 
-<a href="https://github.com/OhMyGuus/BetterCrewLink"> ![BetterCrewLink](https://github.com/OhMyGuus/BetterCrewLink/raw/nightly/logo.png) </a>
+<br />
+<a href="https://github.com/OhMyGuus/BetterCrewLink">
+<img src="https://github.com/OhMyGuus/BetterCrewLink/raw/better-readme/logo.png" alt="Logo" width="256" height="256">
+</a>
+<br/>
