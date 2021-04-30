@@ -1,15 +1,23 @@
-[**Home**](home)
+[**About The Project**](home)
+
 
 - [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
-- [Installation](Installation)
-  - [Windows](Installation#Windows)
-  - [Linux](Installation#Linux)
-  - [Android & Chromebook](Installation#Android--Chromebook)
-  - [iOS & macOS](Installation#iOS--macOS)
-  - [Web](Installation#Web)
+
+**Installation**
+
+- [Windows](Installation#Windows)
+- [Linux](Installation#Linux)
+- [Android & Chromebook](Installation#Android--Chromebook)
+- [iOS & macOS](Installation#iOS--macOS)
+- [Web](Installation#Web)
+
 - [Supported Plataforms](Supported-Plataforms)
+
+**FAQ/Common Issues**
+
 - [FAQ](FAQ)
 - [Common Issues](Common-Issues)
+
 - [Development](Development)
   - [Prerequisites](Development#Prerequisites)
   - [Setup](Development#Setup)
