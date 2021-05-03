@@ -27,7 +27,7 @@
 
 **GPL-3.0 License**
 
-- [**License**](License)
+- [License](License)
 
 <br />
 <a href="https://github.com/OhMyGuus/BetterCrewLink">
