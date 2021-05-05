@@ -31,6 +31,6 @@
 
 <br />
 <a href="https://github.com/OhMyGuus/BetterCrewLink">
-<img src="https://github.com/OhMyGuus/BetterCrewLink/raw/better-readme/logo.png" alt="Logo" width="256" height="256">
+<img src="https://github.com/OhMyGuus/BetterCrewLink/raw/dev/src/renderer/logos/sizes/256-BCL-Logo.png" alt="BetterCrewLink Logo">
 </a>
 <br/>
