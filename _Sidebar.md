@@ -6,9 +6,9 @@
 
 **Installation**
 
-- [Windows](Installation#Windows)
-- [Linux](Installation#Linux)
-- [Android & Chromebook](Installation#Android--Chromebook)
+- [Windows](Installation#Windows-)
+- [Linux](Installation#Linux-)
+- [Android & Chromebook](Installation#AndroidChromebookBluestacks)
 - [iOS & macOS](Installation#iOS--macOS)
 - [Web](Installation#Web)
 
