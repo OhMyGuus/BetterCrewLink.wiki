@@ -1,6 +1,6 @@
-### Windows
+### Windows [![Windows](https://i.imgur.com/CX1j48h.png)](https://youtu.be/dQw4w9WgXcQ "Do not click here")
 
-[Click here](https://github.com/OhMyGuus/BetterCrewLink/releases/latest) or click in the image below and go to the Downloads section and click on "Download from GitHub" or "Download from Mirror" or "Download from CurseForge" (you can download either one, they will download the same program), open the program, join or create a room on Among Us and that's it.
+[Click here](https://github.com/OhMyGuus/BetterCrewLink/releases/latest) or click in the image below and go to the Downloads section and click on "Download from GitHub", "Download from Mirror" or "Download from CurseForge" (you can download either one, they will download the same program), open the program, join or create a room on Among Us and that's it.
 
 [![GitHub Latest Release][latest_release-shield]][latest_release-url]
 
@@ -12,7 +12,7 @@ Use a web version: <a href="https://web.bettercrewl.ink">`https://web.bettercrew
 
 In my opinion I recommend you use the web version if your PC is a very bad PC, because from what I had in my experience with BetterCrewLink people who download BetterCrewLink and use it with a very weak PC (practically on a very weak laptop) no had a good experience, he suffered from robotic voices constantly, so in my opinion if you have a very weak PC, ask your friend who has a medium or good PC to download and use BetterCrewLink, activate the "Mobile Host" option that is in the settings and then just enter the site, accept microphone permission, put the same name in Among Us and the code too and click on "Connect", enter the room and you're done.
 
-### Linux
+### Linux [![Linux](https://i.imgur.com/xFFj5PT.png)](https://youtu.be/dQw4w9WgXcQ "Do not click here")
 
 To install & run it on Linux run the following commands:
 
@@ -29,13 +29,13 @@ The Linux version is thanks to the following contributors:
 - [zbanks](https://github.com/zbanks) -> Memoryjs fork
 - [Donokami](https://github.com/Donokami) -> Testing and helping  
 
-### Android & Chromebook
+### Android/Chromebook/Bluestacks
 
 You will need a person using BetterCrewLink on the PC and with the "Mobile Host" option enabled (to activate and just go in the settings and go down until you find the Mobile Host option) and the person on the cell phone will need to have the application from the [Play Store](https://play.google.com/store/apps/details?id=io.bettercrewlink.app) and when you open the application, allow the permissions it will ask for, put the same name and code that is in Among Us, click on "Connect", enter the room and that's it (remember that the mobile app only supports `https://` servers that don't have `https://` won't work for the mobile version).
 
 [![BetterCrewLink Play Store](https://lh3.googleusercontent.com/cjsqrWQKJQp9RFO7-hJ9AfpKzbUb_Y84vXfjlP0iRHBvladwAfXih984olktDhPnFqyZ0nu9A5jvFwOEQPXzv7hr3ce3QVsLN8kQ2Ao=s0)](https://play.google.com/store/apps/details?id=io.bettercrewlink.app "BetterCrewLink on Play Store")
 
-### iOS & macOS
+### iOS & macOS [![iOS & macOS](https://i.imgur.com/d4X3mKz.png)](https://youtu.be/dQw4w9WgXcQ "Do not click here")
 
 For now there is no support for iOS/macOS, but you can bring support for iOS/macOS by donating, the project needs $100 to pay for Apple license to put the app on the App Store, so if you have money and feel like helping [donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=KS43BDTGN76JQ) or [donate via Ko-fi](https://ko-fi.com/ohmyguus). (The goal has been reached we are working now to get it all working and to get it to the appstore. Thanks for all the support!)
 
