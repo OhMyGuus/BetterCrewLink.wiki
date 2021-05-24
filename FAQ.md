@@ -12,17 +12,20 @@ This number of downloads below and to show how many people have downloaded Bette
 Yes, but if you use a cracked version, please buy the game and help the developers of Among Us, it costs only $5 and if you use a cracked version know that this is illegal and has a high chance of you being arrested using cracked versions of Among Us.
 
 ## Can I play with my CrewLink friend using the BetterCrewLink?
-Yes, as long as you are on the same server, but if your friend activates a personalized Lobby Settings option that you don’t have in CrewLink, the function will only work for those with BetterCrewLink and for CrewLink users the option will not work, that is my recommendation and that you speak for your friends or people in the room to download BetterCrewLink.
+No, in the past there was a compatibility with BetterCrewLink and CrewLink until simply Among Us updates and CrewLink breaks or it is stuck on the screen written "MENU" infinitely and it doesn’t matter what you do will not solve, the only way to solve it asking the person using CrewLink to download BetterCrewLink and use it instead of using the original CrewLink
 
-## Can I play on a BetterCrewLink server using CrewLink or can i play on a CrewLink server using BetterCrewLink?
-Both, the servers works for BetterCrewLink users and with CrewLink users, but it is always recommended that users using the BetterCrewLink server use BetterCrewLink for greater compatibility.
+## Can I play on a BetterCrewLink server using CrewLink?
+No, because CrewLink broked in this new update and it doesn't work, so it just says "MENU" infinitely, you can try to do everything but nothing will work just if you use BetterCrewLink.
+
+## Can I play on a CrewLink server using BetterCrewLink?
+Yes, but you will suffer from some problems, as the VAD (green circle above the user) will not work, the Public Lobby List will also not work and you will suffer from some problems in BetterCrewLink so I highly recommend that you host your server using [BetterCrewLink-server](https://github.com/OhMyGuus/BetterCrewLink-server) instead of using [CrewLink-server](https://github.com/ottomated/CrewLink-server) to avoid these problems or just use the BetterCrewLink Voice Server: <a href="https://web.bettercrewl.ink">`https://web.bettercrewl.ink`</a>.
 
 ## Does BetterCrewLink work with the new update of Among Us without having the "MENU" bug infinitely in the normal CrewLink?
 Yes, it works with many other things that the normal CrewLink doesn't have, if you want to see the list [click here](https://github.com/OhMyGuus/BetterCrewLink/wiki/Extra-features-fixes-in-this-fork).
 
 ## What is the difference if I use BetterCrewLink instead of using CrewLink?
 
-BetterCrewLink is a fork and better version of CrewLink with new features such as: listening to people on cameras, support for mobile, support for new version (2021.13.5) and also with bug fixes such as: fixing NAT problems, robotic voices and it works just like CrewLink did.
+BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mod for Among Us) with new features such as: listening to people on cameras, impostor radio, support for mobile, support for new version (v2021.5.10) and also with bug fixes such as: fixing NAT problems, robotic voices, fix MENU bug and it works just like CrewLink did.
 
 ## Does BetterCrewLink update whenever there is an update?
 Yes, they have an updater that whenever you open the program, it will check for any updates, if there is one it will automatically start updating to the latest version.
