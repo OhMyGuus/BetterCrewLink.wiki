@@ -22,8 +22,12 @@
 - [Development](Development)
   - [Prerequisites](Development#Prerequisites)
   - [Setup](Development#Setup)
+
+**Contributing for Project**
+
 - [Contributing](Contributing)
 - [Translating](Contributing#Translating)
+- [Donate](Donate)
 
 **GPL-3.0 License**
 
