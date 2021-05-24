@@ -21,7 +21,7 @@
 
 - [Development](Development)
   - [Prerequisites](Development#Prerequisites)
-  - [Setup](Development#Setup)
+     - [Setup](Development#Setup)
 
 **Contributing for Project**
 
