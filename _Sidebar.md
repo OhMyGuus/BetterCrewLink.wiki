@@ -8,7 +8,7 @@
 
 - [Windows](Installation#Windows-)
 - [Linux](Installation#Linux-)
-- [Android & Chromebook](Installation#AndroidChromebookBluestacks)
+- [Android/Chromebook/Bluestacks](Installation#AndroidChromebookBluestacks)
 - [iOS & macOS](Installation#iOS--macOS)
 - [Web](Installation#Web)
 
