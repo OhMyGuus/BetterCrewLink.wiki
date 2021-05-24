@@ -1,6 +1,6 @@
 **Info about Project**
 
-- [About The Project](home)
+- [About the Project](home)
 - [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
 - [Supported Plataforms](Supported-Plataforms)
 
