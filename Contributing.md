@@ -106,7 +106,6 @@ There are two methods.
 * [Kajachuan](https://github.com/Kajachuan) for translate [BetterCrewLink](https://github.com/OhMyGuus/BetterCrewLink) to Spanish (Argentina)
 
 A big thanks for all those people who translated and still translating this project to stay alive, thank you so much for being part of this BetterCrewLink community!
-
 </details>
 
 [contributors-shield]: https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors&logo=GitHub
