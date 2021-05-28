@@ -16,6 +16,7 @@
 
 - [FAQ](FAQ)
 - [Common Issues](Common-Issues)
+- [Buttons](Buttons)
 
 **For Developers**
 
