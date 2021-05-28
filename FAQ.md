@@ -25,7 +25,7 @@ Yes, it works with many other things that the normal CrewLink doesn't have, if y
 
 ## What is the difference if I use BetterCrewLink instead of using CrewLink?
 
-BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mod for Among Us) with new features such as: listening to people on cameras, impostor radio, support for mobile, support for new version (v2021.5.10) and also with bug fixes such as: fixing NAT problems, robotic voices, fix MENU bug and it works just like CrewLink did.
+BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mod for Among Us) with new features such as: listening to people on cameras, impostor radio, support for mobile, support for new version (v2021.5.25.2) and also with bug fixes such as: fixing NAT problems, robotic voices, fix MENU bug and it works just like CrewLink did.
 
 ## Does BetterCrewLink update whenever there is an update?
 Yes, they have an updater that whenever you open the program, it will check for any updates, if there is one it will automatically start updating to the latest version.
