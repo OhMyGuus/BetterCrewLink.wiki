@@ -1,6 +1,7 @@
 | Plataform | Supported |
 | ------- | ------------------ |
 | [Steam](#installation) | ✅ |
+| [Epic Games](#installation) | ✅ |
 | [itch.io](#installation) | ✅ |
 | [Microsoft Store](#windows-) | ✅ |
 | [Play Store](https://github.com/OhMyGuus/BetterCrewlink-mobile#androidchromebookbluestacks) | ✅ |
