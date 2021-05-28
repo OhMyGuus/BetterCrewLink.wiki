@@ -1,5 +1,3 @@
-___
-
 <img src="https://i.imgur.com/0be2Wis.png" alt="Mute Button" width="60" height="60">
 
 ### Mute Button
