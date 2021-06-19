@@ -1,6 +1,6 @@
 ### Windows [![Windows](https://i.imgur.com/CX1j48h.png)](https://youtu.be/dQw4w9WgXcQ "Do not click here")
 
-[Click here](https://github.com/OhMyGuus/BetterCrewLink/releases/latest) or click in the image below and go to the Downloads section and click on "Download from GitHub" or "Download from Mirror" (you can download either one, they will download the same program), open the program, join or create a room on Among Us and that's it.
+[Click here](https://github.com/OhMyGuus/BetterCrewLink/releases/latest) or click in the image below and go to the Downloads section and click on "Download from GitHub", "Download from Mirror", "Download from CurseForge", "Download from itch.io" or "Download from GameBanana" (you can download either one, they will download the same program), open the program, join or create a room on Among Us and that's it.
 
 [![GitHub Latest Release][latest_release-shield]][latest_release-url]
 
