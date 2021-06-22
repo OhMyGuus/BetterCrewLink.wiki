@@ -1,1 +1,1 @@
-2020 - 2021 © BetterCrewLink
+© 2020-2021 BetterCrewLink. All Rights Reserved.
