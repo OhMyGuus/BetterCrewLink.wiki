@@ -2,7 +2,8 @@
 
 - [About the Project](home)
 - [Extra features/fixes in this fork](Extra-features-fixes-in-this-fork)
-- [Supported Plataforms](Supported-Plataforms)
+- [App Availability](App-Availability)
+- [Supported Versions Of Among Us](App-Availability#Supported-Versions-Of-Among-Us
 
 **Installation**
 
