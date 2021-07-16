@@ -51,7 +51,7 @@ I recommend that you use: <a href="https://bettercrewl.ink">`https://bettercrewl
 
 ## My question is not here, what do I do?
 
-Talk to us on our [Discord](https://discord.gg/qDqTzvj4SH), or [GitHub](https://github.com/OhMyGuus/BetterCrewLink/issues) or message me on Discord ([ThaGuus#2140](https://discordapp.com/users/508426414387757057)) and speak your question over there and we will help you as soon as possible.
+Talk to us on our [Discord](https://discord.gg/qDqTzvj4SH), or [GitHub](https://github.com/OhMyGuus/BetterCrewLink/issues) or message me on Discord ([ThaGuus#2140](https://discordapp.com/users/508426414387757057)) and say your question over there and we will help you as soon as possible.
 
 ## I want to add a common question that is happening to several people
 
@@ -69,6 +69,6 @@ Yes and he and the [Official Discord of BetterCrewLink](https://discord.gg/qDqTz
 [downloads-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?logo=GitHub&label=Downloads
 [downloads-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/
 [status-shield]: https://img.shields.io/website?down_message=Offline&label=Status&up_message=Online&url=https%3A%2F%2Fbettercrewl.ink%2F
-[status-url]: https://bettercrewl.ink/
-[uptime-shield]: https://img.shields.io/uptimerobot/ratio/m787827421-93842e7a0fa80efd6eb22092?label=Uptime
-[uptime-url]: https://bettercrewl.ink/
+[status-url]: https://matadorprobr.github.io/BetterCrewLink-status/history/better-crew-link-voice-server
+[uptime-shield]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MatadorProBr/BetterCrewLink-status/master/api/better-crew-link-voice-server/uptime.json&label=Uptime
+[uptime-url]: https://matadorprobr.github.io/BetterCrewLink-status/history/better-crew-link-voice-server
