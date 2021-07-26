@@ -29,7 +29,7 @@
 
 - [Contributing](Contributing)
 - [Translating](Contributing#Translating)
-- [Donate](Donate)
+- [Donate](Contributing#Donate)
 
 **GPL-3.0 License**
 
