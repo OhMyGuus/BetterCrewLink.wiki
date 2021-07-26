@@ -26,23 +26,24 @@
     <a href="https://github.com/OhMyGuus/BetterCrewLink/releases/latest/"><img src="https://img.shields.io/github/release-date/OhMyGuus/BetterCrewLink?label=Released&logo=GitHub" alt="GitHub Latest Release Date"></img></a>
     <a href="https://github.com/OhMyGuus/BetterCrewLink/blob/nightly/LICENSE"><img src="https://img.shields.io/github/license/OhMyGuus/BetterCrewLink?label=License" alt="GPL-3.0 License"></img></a>
     <a href="https://github.com/OhMyGuus/BetterCrewLink/actions"><img src="https://img.shields.io/github/workflow/status/OhMyGuus/BetterCrewLink/BetterCrewLink%20Build%20(CI)?label=Build%20%28CI%29&logo=GitHub" alt="GitHub Actions Build"></img></a>
-    <a href="https://matadorprobr.github.io/BetterCrewLink-status/history/better-crew-link-voice-server"><img src="https://img.shields.io/website?down_message=Offline&label=Status&up_message=Online&url=https%3A%2F%2Fbettercrewl.ink%2F" alt="BetterCrewLink Voice Server Status"></img></a>
-    <a href="https://matadorprobr.github.io/BetterCrewLink-status/history/better-crew-link-voice-server"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MatadorProBr/BetterCrewLink-status/master/api/better-crew-link-voice-server/uptime.json&label=Uptime" alt="BetterCrewLink Voice Server Uptime"></img></a>
+    <a href="https://bettercrewlink-status.netlify.app/history/voice-server"><img src="https://img.shields.io/website?down_message=Offline&label=Status&up_message=Online&url=https%3A%2F%2Fbettercrewl.ink%2F" alt="BetterCrewLink Voice Server Status"></img></a>
+    <a href="https://bettercrewlink-status.netlify.app/history/voice-server"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MatadorProBr/BetterCrewLink-status/master/api/voice-server/uptime.json&label=Uptime" alt="BetterCrewLink Voice Server Uptime"></img></a>
     <a href="https://www.paypal.com/donate?hosted_button_id=KS43BDTGN76JQ"><img src="https://img.shields.io/badge/Support-BetterCrewLink-purple?logo=PayPal" alt="Support BetterCrewLink (PayPal)"></img></a>
     <a href="https://ko-fi.com/ohmyguus"><img src="https://img.shields.io/badge/Support-BetterCrewLink-purple?logo=Ko-fi&logoColor=white" alt="Support BetterCrewLink (Ko-fi)"></img></a>
     <a href="https://discord.gg/qDqTzvj4SH"><img src="https://img.shields.io/discord/791516611143270410?color=cornflowerblue&label=Discord&logo=Discord&logoColor=white" alt="Discord Server"></img></a>
     <a href="https://github.com/OhMyGuus/BetterCrewLink/graphs/contributors"><img src="https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors&logo=GitHub" alt="GitHub Contributors"></img></a>
+    <a href="https://crwd.in/bettercrewlink"><img src="https://img.shields.io/badge/Translators-35-brightgreen" alt="Translators"></img></a>
     <a href="https://crwd.in/bettercrewlink"><img src="https://badges.crowdin.net/bettercrewlink/localized.svg" alt="Translations"></img></a>
 </p>
 <hr />
 
 ## About the Project
 
-This project implements proximity voice chat in Among Us. Everyone in an Among Us lobby with this program running will be able to communicate over voice in-game, with no third-party programs required. Spatial audio ensures that you can only hear people close to you.
+This project is a fork of the popular Proximity Voice Chat, [CrewLink](https://github.com/ottomated/CrewLink), with extra features and better support. It implements Proximity Voice Chat in Among Us. Everyone in an Among Us lobby with this program running will be able to communicate over Voice In-Game, with no Third-Party programs required. Spatial audio ensures that you can only hear people close to you.
 
 ## What is the difference if I use BetterCrewLink instead of using CrewLink?
 
-BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mod for Among Us) with new features such as: listening to people on cameras, impostor radio, support for mobile, support for new version (v2021.6.30) and also with bug fixes such as: fixing NAT problems, robotic voices, fix MENU bug and it works just like CrewLink did.
+BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mod for Among Us) with new features such as: listening to people on cameras, impostor radio, support for mobile, support for new version (v2021.6.30 or v2021.7.20) and also with bug fixes such as: fixing NAT problems, robotic voices, fix MENU bug and it works just like CrewLink did.
 
 [downloads-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?logo=GitHub&label=Downloads
 [downloads-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/
@@ -61,9 +62,9 @@ BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mo
 [github_actions-shield]: https://img.shields.io/github/workflow/status/OhMyGuus/BetterCrewLink/BetterCrewLink%20Build%20(CI)?label=Build%20%28CI%29&logo=GitHub
 [github_actions-url]: https://github.com/OhMyGuus/BetterCrewLink/actions
 [status-shield]: https://img.shields.io/website?down_message=Offline&label=Status&up_message=Online&url=https%3A%2F%2Fbettercrewl.ink%2F
-[status-url]: https://bettercrewl.ink/
-[uptime-shield]: https://img.shields.io/uptimerobot/ratio/m787827421-93842e7a0fa80efd6eb22092?label=Uptime
-[uptime-url]: https://bettercrewl.ink/
+[status-url]: https://bettercrewlink-status.netlify.app/history/voice-server
+[uptime-shield]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MatadorProBr/BetterCrewLink-status/master/api/voice-server/uptime.json&label=Uptime
+[uptime-url]: https://bettercrewlink-status.netlify.app/history/voice-server
 [paypal-shield]: https://img.shields.io/badge/Support-BetterCrewLink-purple?logo=PayPal
 [paypal-url]: https://www.paypal.com/donate?hosted_button_id=KS43BDTGN76JQ
 [kofi-shield]: https://img.shields.io/badge/Support-BetterCrewLink-purple?logo=Ko-fi&logoColor=white
@@ -72,5 +73,7 @@ BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mo
 [discord-url]: https://discord.gg/qDqTzvj4SH
 [contributors-shield]: https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors&logo=GitHub
 [contributors-url]: https://github.com/OhMyGuus/BetterCrewLink/graphs/contributors
+[translators-shield]: https://img.shields.io/badge/Translators-35-brightgreen
+[translators-url]: https://crwd.in/bettercrewlink
 [crowdin-shield]: https://badges.crowdin.net/bettercrewlink/localized.svg
 [crowdin-url]: https://crwd.in/bettercrewlink
