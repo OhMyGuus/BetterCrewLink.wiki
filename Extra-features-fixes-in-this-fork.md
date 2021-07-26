@@ -1,31 +1,32 @@
 ```
 - OBS Browsersource Overlay.
-- Hear People in Vision Only.
+- Hear People In Vision Only.
 - Walls Block Audio. 
 - Volume Sliders.
 - Public Lobby List.
-- Other languages.
-- Better mod compatibility.
-- It doesn't break when someone leaves/disconnects.
-- It works on any network even with UPnP disabled. (Strict NAT)
-- More fun settings like hearing through cameras, impostor radio.
-- You can actually disable the overlay.
-- 32bit support, Windows 7 support.
-- You can change the volume of alive players after you died.
-- You can set BetterCrewLink to topmost.
-- Settings actually sync between players and not half.
-- CPU usage is lower than original CrewLink.
-- You can actually press the mute key/deafen key while clicked on BetterCrewLink.
-- Your mouse doesn't start to lag because of the buggy input hook.
-- You can play BetterCrewLink without having to be stuck in MENU infinitely.
-- Changing the speaker setting does actually something unlike original CrewLink where it is always using the default output.
+- Multiple Languages.
+- Better Mod Compatibility.
+- It Doesn't break when Players Leave/Disconnect.
+- It Works on Any Network even with UPnP Disabled. (Strict NAT)
+- More Fun Settings Like Hearing Through Cameras, Impostor Radio.
+- You can actually disable the Overlay.
+- 32bit Support.
+- Windows 7 Support.
+- You can change the Volume of Alive Players after you die.
+- You can set BetterCrewLink to Topmost.
+- Settings Actually Sync Between Players and not Half.
+- CPU Usage is Lower than Original CrewLink.
+- You can actually press the Mute Key/Deafen Key while clicked on BetterCrewLink.
+- Your Mouse doesn't start to Lag because of the Buggy Input Hook.
+- You can play BetterCrewLink without having to be stuck in MENU Infinitely.
+- Changing the Speaker Setting does actually something unlike Original CrewLink where it is always using the Default Output.
 - Microphone Echo Cancellation.
 - Microphone Eoise Suppression.
-- More overlay positions and you can set the overlay to the top/bottom and you can set it so it shows everyone even when they aren't talking.
-- You can set the lobby up so only death people can talk. (normal lobbies but then with death talk)
-- Support for new/older versions of Among Us. (v2021.5.25.2)
-- Support for other platforms. (itch.io, Play Store, App Store, Nintendo Switch, Beta)
-- Support for Custom Colors/Hats/Skins. (mods that add more colors/hats/skins)
-- Support for Linux.
-- Support for Mobile.
+- More Overlay Positions and you can set the Overlay to the Top/Bottom and you can set It so It shows Everyone Even When Dead.
+- You can set the Lobby Up so Only Death people can talk. (Normal Lobbies but then with Death Talk)
+- Support For New/Older Versions of Among Us. (v2021.6.30)
+- Support For Other Platforms. (itch.io, Play Store, App Store, Nintendo Switch, Beta, PlayStation 4 and PlayStation 5 & XBOX Series X/S (Coming Soon)
+- Support For Custom Colors/Hats/Skins. (Mods that Add More Colors/Hats/Skins)
+- Support For Linux.
+- Support For Mobile. (iOS App Coming Soon)
 ```
