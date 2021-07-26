@@ -1,3 +1,4 @@
+<!-- CONTRIBUTORS -->
 ## Contributors
 
 PC: [![GitHub Contributors][contributors-shield]][contributors-url]\
@@ -20,6 +21,7 @@ Server: [![BetterCrewLink Server Contributors](https://img.shields.io/github/con
 
 A big thanks for all those people who contributed and still contributing to keep this project stay alive, thank you so much for being part of this BetterCrewLink Community!
 
+<!-- TRANSLATORS -->
 ## Translators
 
 [![Crowdin Translations][crowdin-shield]][crowdin-url] [![Translators][translators-shield]][translators-url]
@@ -54,6 +56,7 @@ A big thanks for all those people who contributed and still contributing to keep
 
 A big thanks to all those who translated and are still translating to keep this project alive, thank you all so much for being part of the BetterCrewLink Community!
 
+<!-- DONATORS -->
 ## Donators
 
 * Johann: Donated $40 for the iOS & Mobile progression and to thank The Developer, Thank You Soo Much!
@@ -69,6 +72,7 @@ A big thanks to all those who translated and are still translating to keep this 
 * BChoy: Donated $47 Thank You.
 * Bambii: Donated $51 Thank You.
 
+<!-- RESOURCES -->
 ## Resources
 
 * [CrewLink](https://github.com/ottomated) - The Official CrewLink App.
@@ -77,6 +81,8 @@ A big thanks to all those who translated and are still translating to keep this 
 * [node-keyboard-watcher](https://github.com/OhMyGuus/node-keyboard-watcher) - For making it easy to make a Push To Talk, Push To Mute and Impostor Radio.
 * [electron-overlay-window](https://github.com/OhMyGuus/electron-overlay-window) - For making it easy to make Overlays.
 * [simple-peer](https://github.com/vrnagy/simple-peer) - For making it easy to make [WebRTC](https://webrtc.org/) for [Voice Servers](https://github.com/OhMyGuus/BetterCrewLink-server).
+
+and you that are reading this ❤️
 
 [contributors-shield]: https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors&logo=GitHub
 [contributors-url]: https://github.com/OhMyGuus/BetterCrewLink/graphs/contributors
