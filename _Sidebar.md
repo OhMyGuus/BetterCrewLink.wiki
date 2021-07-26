@@ -31,6 +31,10 @@
 - [Translating](Contributing#Translating)
 - [Donate](Contributing#Donate)
 
+👀
+
+- [Credits](Credits)
+
 **GPL-3.0 License**
 
 - [License](License)
