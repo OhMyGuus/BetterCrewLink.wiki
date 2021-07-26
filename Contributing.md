@@ -1,5 +1,3 @@
-## Contributing
-
 Any Contributions you make are Greatly Appreciated.
 
 Needed [Git](https://git-scm.com/downloads) for Contributing.
