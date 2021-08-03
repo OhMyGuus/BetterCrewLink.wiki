@@ -18,6 +18,7 @@
 - [FAQ](FAQ)
 - [Common Issues](Common-Issues)
 - [Buttons](Buttons)
+- [Changelog](Changelog)
 
 **For Developers**
 
