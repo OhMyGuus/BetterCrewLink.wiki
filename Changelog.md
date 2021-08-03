@@ -1,4 +1,4 @@
-# BetterCrewLink Changelog
+### BetterCrewLink Changelog
 
 A changelog for BetterCrewLink in case people want to see changes from the new/old versions.
 
