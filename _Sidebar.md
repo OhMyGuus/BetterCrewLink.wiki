@@ -19,6 +19,7 @@
 - [Common Issues](Common-Issues)
 - [Buttons](Buttons)
 - [Changelog](Changelog)
+- [Status](Status)
 
 **For Developers**
 
