@@ -21,6 +21,7 @@
 <p>
 <p align="center">
     <a href="https://github.com/OhMyGuus/BetterCrewLink/releases/"><img src="https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?logo=GitHub&label=Downloads" alt="GitHub Downloads"></img></a>
+    <a href="https://www.curseforge.com/among-us/all-mods/bettercrewlink-proximity-chat/files"><img src="http://cf.way2muchnoise.eu/full_463977_downloads.svg" alt="CurseForge Downloads"></img></a>
     <a href="https://github.com/OhMyGuus/BetterCrewLink/releases/latest/"><img src="https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/latest/total?label=Downloads%20%28latest%20release%29&logo=GitHub" alt="GitHub Downloads Latest Release"></img></a>
     <a href="https://github.com/OhMyGuus/BetterCrewLink/releases/latest/"><img src="https://img.shields.io/github/v/release/OhMyGuus/BetterCrewLink?logo=GitHub&color=success&label=Latest%20Release" alt="GitHub Latest Release"></img></a>
     <a href="https://github.com/OhMyGuus/BetterCrewLink/releases/latest/"><img src="https://img.shields.io/github/release-date/OhMyGuus/BetterCrewLink?label=Released&logo=GitHub" alt="GitHub Latest Release Date"></img></a>
@@ -32,7 +33,7 @@
     <a href="https://ko-fi.com/ohmyguus"><img src="https://img.shields.io/badge/Support-BetterCrewLink-purple?logo=Ko-fi&logoColor=white" alt="Support BetterCrewLink (Ko-fi)"></img></a>
     <a href="https://discord.gg/qDqTzvj4SH"><img src="https://img.shields.io/discord/791516611143270410?color=cornflowerblue&label=Discord&logo=Discord&logoColor=white" alt="Discord Server"></img></a>
     <a href="https://github.com/OhMyGuus/BetterCrewLink/graphs/contributors"><img src="https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors&logo=GitHub" alt="GitHub Contributors"></img></a>
-    <a href="https://crwd.in/bettercrewlink"><img src="https://img.shields.io/badge/Translators-35-brightgreen" alt="Translators"></img></a>
+    <a href="https://crwd.in/bettercrewlink"><img src="https://img.shields.io/badge/Translators-36-brightgreen" alt="Translators"></img></a>
     <a href="https://crwd.in/bettercrewlink"><img src="https://badges.crowdin.net/bettercrewlink/localized.svg" alt="Translations"></img></a>
 </p>
 <hr />
@@ -45,8 +46,10 @@ This project is a fork of the popular Proximity Voice Chat, [CrewLink](https://g
 
 BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mod for Among Us) with new features such as: listening to people on cameras, impostor radio, support for mobile, support for new version (v2021.6.30 or v2021.7.20) and also with bug fixes such as: fixing NAT problems, robotic voices, fix MENU bug and it works just like CrewLink did.
 
-[downloads-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?logo=GitHub&label=Downloads
-[downloads-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/
+[github-downloads-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/total?logo=GitHub&label=Downloads
+[github-downloads-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/
+[curseforge-downloads-shield]: http://cf.way2muchnoise.eu/full_463977_downloads.svg
+[curseforge-downloads-url]: https://www.curseforge.com/among-us/all-mods/bettercrewlink-proximity-chat/files
 [downloads_latest_release-shield]: https://img.shields.io/github/downloads/OhMyGuus/BetterCrewLink/latest/total?label=Downloads%20%28latest%20release%29&logo=GitHub
 [downloads_latest_release-url]: https://github.com/OhMyGuus/BetterCrewLink/releases/latest/
 [latest_release-shield]: https://img.shields.io/github/v/release/OhMyGuus/BetterCrewLink?logo=GitHub&color=success&label=Latest%20Release
@@ -73,7 +76,7 @@ BetterCrewLink is a fork and better version of CrewLink (proximity voice chat mo
 [discord-url]: https://discord.gg/qDqTzvj4SH
 [contributors-shield]: https://img.shields.io/github/contributors/OhMyGuus/BetterCrewLink?label=Contributors&logo=GitHub
 [contributors-url]: https://github.com/OhMyGuus/BetterCrewLink/graphs/contributors
-[translators-shield]: https://img.shields.io/badge/Translators-35-brightgreen
+[translators-shield]: https://img.shields.io/badge/Translators-36-brightgreen
 [translators-url]: https://crwd.in/bettercrewlink
 [crowdin-shield]: https://badges.crowdin.net/bettercrewlink/localized.svg
 [crowdin-url]: https://crwd.in/bettercrewlink
