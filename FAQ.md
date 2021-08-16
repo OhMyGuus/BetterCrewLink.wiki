@@ -73,6 +73,6 @@ Yes and he and the [Official Discord of BetterCrewLink](https://discord.gg/qDqTz
 [curseforge-downloads-shield]: http://cf.way2muchnoise.eu/full_463977_downloads.svg
 [curseforge-downloads-url]: https://www.curseforge.com/among-us/all-mods/bettercrewlink-proximity-chat/files
 [status-shield]: https://img.shields.io/website?down_message=Offline&label=Status&up_message=Online&url=https%3A%2F%2Fbettercrewl.ink%2F
-[status-url]: https://matadorprobr.github.io/BetterCrewLink-status/history/better-crew-link-voice-server
-[uptime-shield]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MatadorProBr/BetterCrewLink-status/master/api/better-crew-link-voice-server/uptime.json&label=Uptime
-[uptime-url]: https://matadorprobr.github.io/BetterCrewLink-status/history/better-crew-link-voice-server
+[status-url]: https://bettercrewlink-status.netlify.app/history/voice-server
+[uptime-shield]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MatadorProBr/BetterCrewLink-status/master/api/voice-server/uptime.json&label=Uptime
+[uptime-url]: https://bettercrewlink-status.netlify.app/history/voice-server
