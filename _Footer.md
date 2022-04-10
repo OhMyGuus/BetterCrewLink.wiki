@@ -1,4 +1,4 @@
-© 2020-2021 BetterCrewLink. All Rights Reserved.
+© 2020-2022 BetterCrewLink. All Rights Reserved.
 # ⚠️WARNING:
 The Wiki is outdated meaning some information contained here is not updated, the same thing goes for the [README.md](https://github.com/OhMyGuus/BetterCrewLink).
 
